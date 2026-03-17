@@ -4,7 +4,7 @@ import dal
 app = FastAPI(title='Digital Hunter')
 
 
-@app.get('/1/movement_alerts')
+@app.get('/1')
 def get_movement_alerts():
     return dal.get_movement_alerts()
 
