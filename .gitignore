@@ -1,2 +1,4 @@
 .idea
 .venv
+queries/__pycache__/
+queries/maps_data/__pycache__/
